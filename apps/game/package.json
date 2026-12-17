@@ -9,12 +9,12 @@
     "typecheck": "next typegen && tsc --noEmit"
   },
   "dependencies": {
-    "@ai-sdk/anthropic": "4.0.99",
-    "@ai-sdk/openai-compatible": "3.0.87",
-    "@ai-sdk/react": "4.0.169",
-    "@json-render/core": "0.22.0",
-    "@json-render/react": "0.22.0",
-    "ai": "7.0.165",
+    "@ai-sdk/anthropic": "4.0.111",
+    "@ai-sdk/openai-compatible": "3.0.96",
+    "@ai-sdk/react": "4.0.189",
+    "@json-render/core": "0.23.2",
+    "@json-render/react": "0.23.2",
+    "ai": "7.0.184",
     "next": "15.5.29",
     "react": "19.3.1",
     "react-dom": "19.3.1",
@@ -22,8 +22,8 @@
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@types/node": "24.19.2",
-    "@types/react": "19.3.0",
+    "@types/node": "24.19.4",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "typescript": "6.0.3"
   }
